@@ -1,0 +1,308 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+    color: white;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    padding: 40px;
+}
+
+main>h1 {
+    font-size: 6rem;
+}
+
+.top {
+    width: 25%;
+}
+
+.card-container {
+    position: absolute;
+    height: 50%;
+    display: flex;
+    gap: 20px;
+    top: 35%;
+}
+
+.card {
+    width: 260px;
+    height: 400px;
+    background: linear-gradient(145deg, #171614, #0d0d0c);
+    border: 1px solid #272522;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    position: relative;
+}
+
+.drink-img {
+    width: 230px;
+    height: 280px;
+    object-fit: contain;
+    margin-top: 5px;
+}
+
+.card-content {
+    margin-top: -5px;
+}
+
+.card h2 {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin: 0;
+}
+
+.card p {
+    color: #999;
+    font-size: 13px;
+    margin: 7px 0 12px;
+}
+
+.line {
+    width: 50px;
+    height: 2px;
+    background: #e88900;
+    margin: auto;
+}
+
+.card h3 {
+    color: #ff8c00;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.first {
+    border: 1px solid #ff8a00;
+    box-shadow:
+        0 0 10px rgba(255, 138, 0, 0.3),
+        0 10px 25px rgba(255, 138, 0, 0.15);
+}
+
+.signature-btn {
+    padding: 5px 11px;
+    border-radius: 18px;
+    font-size: 12px;
+    background: rgba(20, 16, 12, 0.9);
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: #ff8a00;
+    border: 1px solid #ff8a00;
+    box-shadow:
+        0 0 10px rgba(255, 138, 0, 0.3),
+        0 10px 25px rgba(255, 138, 0, 0.15);
+}
+
+.signature-btn>span {
+    color: #ff8a00;
+}
+
+.chef-special {
+    width: calc(100% - 40px);
+    max-width: 1460px;
+    min-height: 465px;
+    margin: 22px auto;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 30px;
+    background:
+        radial-gradient(circle at 20% 50%,
+            rgba(255, 130, 20, 0.05),
+            transparent 30%),
+        linear-gradient(120deg, #151413, #090909);
+
+    border: 1px solid #292725;
+    box-shadow:
+        0 0 10px rgba(255, 138, 0, 0.3),
+        0 10px 25px rgba(255, 138, 0, 0.15);
+}
+
+.food-image {
+    width: 400px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+}
+
+.food-image img {
+    width: 380px;
+    max-height: 450px;
+    object-fit: contain;
+    filter:
+        drop-shadow(0 15px 20px rgba(0, 0, 0, 0.8)) drop-shadow(0 0 10px rgba(255, 120, 0, 0.08));
+}
+
+.special-content {
+    position: relative;
+    z-index: 3;
+    max-width: 700px;
+    margin-left: 45px;
+    padding: 40px 20px;
+}
+
+
+.eyebrow {
+    color: #ff8a00;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    display: inline-block;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.special-content h1 {
+    margin: 0 0 14px;
+    font-family: Georgia, serif;
+    font-size: 52px;
+    line-height: 1.1;
+    font-weight: 500;
+    color: #f4f1ed;
+}
+
+
+.intro {
+    margin: 0 0 25px;
+    color: #aaa;
+    font-size: 21px;
+}
+
+.description {
+    max-width: 690px;
+    color: #9b9997;
+    font-size: 19px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.explore-btn {
+    height: 62px;
+    min-width: 265px;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 35px;
+    border: 2px solid #c66b08;
+    background: #0d0d0d;
+    color: #ff8a00;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.35s ease;
+}
+
+.explore-btn span {
+    font-size: 34px;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
+
+.leaf-decoration {
+    position: absolute;
+    right: 20px;
+    bottom: -70px;
+    font-size: 440px;
+    font-family: Georgia, serif;
+    color: rgba(121, 55, 10, 0.18);
+    transform: rotate(-20deg);
+    pointer-events: none;
+}
+.bottom {
+    position: absolute;
+    top: 95%;
+}
+
+.footer {
+    min-height: 75px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #080808;
+    border-top: 2px solid #5d2d08;
+    color: #999;
+    font-family: Georgia, serif;
+    position: absolute;
+    top: 170%;
+    gap: 8%;
+}
+
+.copyright {
+    font-size: 17px;
+    white-space: nowrap;
+}
+
+.footer-nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.footer-nav a {
+    color: #999;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: #ff8a00;
+}
+
+.footer-nav span {
+    color: #ff8a00;
+    font-size: 18px;
+}
+
+.social {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.follow {
+    margin-right: 8px;
+    font-size: 15px;
+    color: #999;
+}
+.social-icon {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #a75b0b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff8a00;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+.social-icon img {
+    width: 16px;
+    height: 16px;
+}

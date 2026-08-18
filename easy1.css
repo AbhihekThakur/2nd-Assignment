@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(231, 224, 224);
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    position: relative;
+
+}
+
+.logoImg {
+    height: 50px;
+    position: absolute;
+    top: 20px;
+    left: 5px;
+}
+
+.logoText {
+    color: rgb(92, 20, 20);
+    font-size: small;
+    text-align: right;
+    position: absolute;
+    top: 20px;
+    right: 25px;
+}
+
+.mainHeading {
+    height: auto;
+    width: 60%;
+    position: relative;
+    left: 25%;
+    top: 20px;
+}
+
+.highlight-image {
+    position: relative;
+    display: inline-block;
+    border: 2px solid black;
+    height: 40px;
+    width: 100px;
+    border-radius: 40px;
+    /* background-image: url(./asset/easyspan.png); */
+    background: linear-gradient(135deg,
+            #e86c07,
+            #e27c00e4,
+            #3d0303);
+}
+
+.highlight-image img {
+    height: 60px;
+    bottom: 0px;
+    position: absolute;
+}
+
+.mainHeading h1 {
+    font-size: 4rem;
+    font-weight: 400;
+    line-height: 1;
+    color: rgb(92, 20, 20);
+}
+
+.secHeading {
+    position: absolute;
+    left: 210px;
+}
+
+.desc {
+    position: absolute;
+    height: auto;
+    width: 35.5%;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.2;
+    color: rgb(92, 20, 20);
+    top: 220%;
+    left: 23%;
+}
+
+.card {
+    height: 40%;
+    display: flex;
+    gap: 3%;
+    position: absolute;
+    top: 60%;
+    left: 39%;
+    width: 61%;
+    height: 300px;
+}
+
+.imgDiv {
+    height: 90%;
+    width: 30%;
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+}
+
+.box1 {
+    background-image: url(./asset/easy01.jpeg);
+}
+
+.box2 {
+    background-image: url(./asset/eassy02.png);
+}
+
+.box3 {
+    background-image: url(./asset/easy03.webp);
+}
+
+.textLeft{
+    width: 4%;
+    position: absolute;
+    top: 85%;
+    left: 25px;
+}
+.textLeft h3{
+    font-size: 0.9rem;
+    line-height: 1.2;
+    color: rgb(92, 20, 20);
+    text-decoration: underline;
+}
+
+.secHeading1{
+   position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+}
+
+.secHeading1 h1{
+    font-size: 4rem;
+    font-weight: 400;
+    line-height: 1;
+    color: rgb(92, 20, 20);
+    /* text-align: center; */
+}
+.secHeading1 p{
+    width: 35%;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.2;
+    color: rgb(92, 20, 20);
+
+    margin: 20px auto 0;
+}
+span{
+    color: rgba(164, 115, 99, 0.865);
+}
